@@ -1,3 +1,4 @@
+# README
 🏛️ The Last Rune: 잊혀진 신들의 설계도
 "공허에 잠식된 세계, 당신은 마지막 룬(The Last Rune)을 각인하여 질서를 되찾을 수 있습니까?"
 
